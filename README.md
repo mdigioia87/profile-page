@@ -1,7 +1,7 @@
 # Matt Digioia Portfolio
 
 A responsive portfolio landing page that presents my front-end projects and
-front-end work for distributed teams.
+my goal of working remotely in front-end development.
 
 ## Preview
 
