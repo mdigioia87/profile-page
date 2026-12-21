@@ -13,7 +13,7 @@ front-end work for distributed teams.
 - Logical heading hierarchy
 - Responsive layout for desktop and mobile screens
 - Accessible text contrast and readable spacing
-- Featured Async Team Pulse API project
+- Featured Repository Pulse API project
 - Clear personal identity and front-end work positioning
 - Links to all portfolio projects
 - No JavaScript or external dependencies
