@@ -1,7 +1,7 @@
 # Matt Digioia Portfolio
 
 A responsive portfolio landing page that presents my front-end projects and
-remote-work focus.
+independent remote-work capability.
 
 ## Preview
 
@@ -14,6 +14,7 @@ remote-work focus.
 - Responsive layout for desktop and mobile screens
 - Accessible text contrast and readable spacing
 - Featured Async Team Pulse API project
+- Clear independent remote-work positioning
 - Links to all portfolio projects
 - No JavaScript or external dependencies
 
