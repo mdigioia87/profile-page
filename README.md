@@ -1,7 +1,7 @@
 # Matt Digioia Portfolio
 
 A responsive portfolio landing page that presents my front-end projects and
-independent remote-work capability.
+front-end work for distributed teams.
 
 ## Preview
 
@@ -14,7 +14,7 @@ independent remote-work capability.
 - Responsive layout for desktop and mobile screens
 - Accessible text contrast and readable spacing
 - Featured Async Team Pulse API project
-- Clear independent remote-work positioning
+- Clear personal identity and front-end work positioning
 - Links to all portfolio projects
 - No JavaScript or external dependencies
 
