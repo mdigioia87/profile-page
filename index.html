@@ -3,28 +3,96 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Profile Page</title>
+    <title>Matt Digioia | Remote Front-End Developer Portfolio</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header>
-      <h1>Hello, my name is Matt Digioia</h1>
+      <p class="eyebrow">Matt Digioia</p>
+      <h1>Front-end developer building clear tools for remote teams</h1>
+      <p>
+        I create accessible, responsive web projects that turn everyday
+        asynchronous-work problems into simple, useful experiences.
+      </p>
+      <a class="primary-link" href="#projects">View my projects</a>
     </header>
 
     <main>
       <section aria-labelledby="about-heading">
-        <h2 id="about-heading">About Me</h2>
-        <p>I am learning web development and working toward a remote job.</p>
+        <h2 id="about-heading">About me</h2>
+        <p>
+          I am building a focused front-end portfolio for asynchronous remote
+          work. My projects emphasize accessible interfaces, clear written
+          communication, useful data, and practical problem-solving.
+        </p>
       </section>
 
-      <section aria-labelledby="goals-heading">
-        <h2 id="goals-heading">My Goals</h2>
-        <ul>
-          <li>Learn web development</li>
-          <li>Build a portfolio</li>
-          <li>Find an asynchronous remote job</li>
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Featured projects</h2>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <p class="project-type">API project</p>
+            <h3>Async Team Pulse</h3>
+            <p>
+              Search a GitHub profile, understand repository activity, filter
+              by language, save profiles, and copy a concise team-status update.
+            </p>
+            <a href="https://mdigioia87.github.io/async-team-pulse/"
+              target="_blank" rel="noreferrer">Open Async Team Pulse</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Communication tool</p>
+            <h3>Async Work Update</h3>
+            <p>
+              Format completed work, blockers, and next steps into a clear
+              update that can be copied for a remote team.
+            </p>
+            <a href="https://mdigioia87.github.io/async-work-update/"
+              target="_blank" rel="noreferrer">Open Async Work Update</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">JavaScript app</p>
+            <h3>Task Tracker</h3>
+            <p>
+              Create, complete, delete, and persist tasks in a responsive,
+              keyboard-friendly interface.
+            </p>
+            <a href="https://mdigioia87.github.io/task-tracker/"
+              target="_blank" rel="noreferrer">Open Task Tracker</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Foundation project</p>
+            <h3>Profile Page</h3>
+            <p>
+              A semantic, responsive introduction built with accessible HTML
+              and CSS.
+            </p>
+            <a href="https://mdigioia87.github.io/profile-page/"
+              target="_blank" rel="noreferrer">Open Profile Page</a>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills demonstrated</h2>
+        <ul class="skills-list">
+          <li>Semantic HTML</li>
+          <li>Responsive CSS</li>
+          <li>JavaScript</li>
+          <li>REST APIs</li>
+          <li>Accessibility</li>
+          <li>Git and GitHub</li>
+          <li>Local storage</li>
+          <li>Async communication</li>
         </ul>
       </section>
     </main>
+
+    <footer>
+      <p>Built by Matt Digioia for asynchronous remote work.</p>
+    </footer>
   </body>
 </html>

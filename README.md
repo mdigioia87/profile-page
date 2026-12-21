@@ -1,6 +1,7 @@
-# Profile Page
+# Matt Digioia Portfolio
 
-A simple, responsive profile page built with semantic HTML and CSS.
+A responsive portfolio landing page that presents my front-end projects and
+remote-work focus.
 
 ## Preview
 
@@ -8,10 +9,12 @@ A simple, responsive profile page built with semantic HTML and CSS.
 
 ## Features
 
-- Semantic page structure with a header, main content, and labeled sections
+- Semantic page structure with a header, main content, project cards, and footer
 - Logical heading hierarchy
 - Responsive layout for desktop and mobile screens
 - Accessible text contrast and readable spacing
+- Featured Async Team Pulse API project
+- Links to all portfolio projects
 - No JavaScript or external dependencies
 
 ## Open the project
@@ -24,7 +27,7 @@ A simple, responsive profile page built with semantic HTML and CSS.
 ## Files
 
 - `index.html` contains the page structure and content.
-- `styles.css` contains the layout, colors, spacing, and responsive rules.
+- `styles.css` contains the layout, project cards, colors, and responsive rules.
 - `screenshots/profile-page.png` shows the current page.
 
 ## What I learned
